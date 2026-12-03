@@ -100,6 +100,23 @@ outputs/<user>/<dataset>/net.clip_target.Model/expN/
 
 Each run creates a new `expN` directory, with the best saved checkpoint at `weights/best_model.pt`.
 
+
+## Citation
+If our project is helpful for your research, please consider citing:
+```bibtex
+@ARTICLE{11771013,
+  author={Yao, Shaowu and Lei, Qing and Zhang, Hongbo and Du, Jixiang and Gou, Jin and Gao, Shangce},
+  journal={IEEE Transactions on Circuits and Systems for Video Technology}, 
+  title={H-SynerFlow: Learning Synergetic Spatio-Temporal Flows via Hypergraph Structures for Action Quality Assessment}, 
+  year={2026},
+  volume={},
+  number={},
+  pages={1-1},
+  doi={10.1109/TCSVT.2026.3749931}
+  }
+```
+
+
 ## Acknowledgements
 
 Our work benefited from several outstanding projects in related areas, including: [DHG (hypergraph)](https://github.com/iMoonLab/DeepHypergraph), [ST-GCN (action recognition)](https://github.com/yysijie/st-gcn/tree/master), and [MAGR (action quality assessment)](https://github.com/ZhouKanglei/MAGR_CAQA).
